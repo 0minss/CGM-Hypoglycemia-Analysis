@@ -116,4 +116,4 @@ python -m unittest -v
 
 - [논문 원고 · 연속혈당측정 시계열에서 평균 기반 집계의 한계와 변동성 기반 Feature의 유용성](materials/paper.pdf)
 - [한국보건정보통계학회 포스터 · 주요 결과와 임상 변수 분석](materials/poster.pdf)
-- [학회 발표 · CGM 기반 저혈당 위험군 정의와 패턴 분석](materials/presentation.pdf) — 3쪽과 10쪽의 개인별 기록을 집단 요약으로 교체한 공유본
+- [학회 발표 · CGM 기반 저혈당 위험군 정의와 패턴 분석](materials/presentation.pdf) 
