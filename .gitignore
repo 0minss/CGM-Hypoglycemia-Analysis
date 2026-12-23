@@ -1,0 +1,11 @@
+*
+!/.gitignore
+!/README.md
+!/cgm.py
+!/test_cgm.py
+!/docs/
+!/docs/methodology.md
+!/docs/experimental_results.md
+!/figures/
+!/figures/analysis_results.png
+!/figures/research_pipeline.png
